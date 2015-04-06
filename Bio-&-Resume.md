@@ -10,5 +10,7 @@ A short 100+ word bio about myself.
 ##Experience 
 
 ##Skill Set
+* Loud
+* Design stuff
 
 ##Contact Information  
