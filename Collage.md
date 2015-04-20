@@ -28,3 +28,5 @@ Dir en Grey
 * ![Coffee](http://theselby.com/media/2_28_11_SupremeCoffee7598.jpg)
 ![Wedding](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi_HPj7h3ShVmP2U0vT9Hm37hUggkn8YYkRa5--A8wdhYGmcEG7Q)
 ![Nagoya](http://img2.wikia.nocookie.net/__cb20150106021709/degrassi/images/4/4c/Nagoya-Japan-G01.jpg)
+http://archive.ias.unu.edu/images/articles/yokohama.jpg
+https://secure.as1.wdpromedia.com/media/dftwh/disney-boutique/bridal-gowns/DW_Boutique_Category1_Bridal_Cin-210.jpg
